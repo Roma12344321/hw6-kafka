@@ -1,0 +1,9 @@
+.idea/
+.vscode/
+.DS_Store
+
+hw6-kafka
+/app
+
+results/*.tmp
+stream.txt

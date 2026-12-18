@@ -1,0 +1,6 @@
+Опыт alos №1 (at_least_once), генерация 01:46:35 - 01:49:40
+01:47:20 docker kill hw-transfers-app-1
+01:47:32 docker start hw-transfers-app-1
+01:48:25 docker kill hw-transfers-app-2
+01:48:50 docker start hw-transfers-app-2
+Все проверки пройдены, опыт повторён (см. alos2)

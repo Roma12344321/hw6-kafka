@@ -1,0 +1,5 @@
+Опыт eos (exactly_once), генерация 01:40:35 - 01:43:37
+01:41:19 docker kill hw-transfers-app-1
+01:41:34 docker start hw-transfers-app-1
+01:42:25 docker kill hw-transfers-app-2
+01:42:45 docker start hw-transfers-app-2
